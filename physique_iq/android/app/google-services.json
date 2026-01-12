@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "745399658774",
+    "project_id": "physiqueiq-cdd6c",
+    "storage_bucket": "physiqueiq-cdd6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745399658774:android:20b95012cd01a8aef50837",
+        "android_client_info": {
+          "package_name": "com.physiqueiq.physique_iq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "745399658774-t810q6p9k05nsl378las9f1bp2h4na6n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj1KjsGQG_3TCeaxmeAuwDndj5jS91Udo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "745399658774-t810q6p9k05nsl378las9f1bp2h4na6n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "745399658774-ccu46h3gfsdtvauh6ccitnafvjphmmte.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.physiqueiq"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
